@@ -25,7 +25,7 @@ export const userAPI = {
 
   logout: async () => {
     await deleteSession();
-    redirect("/login");
+    return { message: "logged-in successfully!" };
   },
 };
 
